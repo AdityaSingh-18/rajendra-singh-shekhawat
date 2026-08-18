@@ -1,0 +1,4125 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Rajendra Shekhawat - Ex IAS Officer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    />
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"
+    />
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css"
+    />
+
+    <style>
+        :root {
+            --primary: #0a1c2a;
+            --primary-light: #162f45;
+            --primary-dark: #050e15;
+            --gold: #b89253;
+            --gold-light: #cbb081;
+            --gold-dark: #937036;
+            --cream: #faf8f5;
+            --cream-dark: #efeae2;
+            --white: #ffffff;
+            --text-dark: #2b2b2b;
+            --text-light: #6b7280;
+            --text-muted: #9ca3af;
+            --header-h: 80px;
+            --max-width: 1200px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Plus Jakarta Sans", Arial, sans-serif;
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        body.no-scroll {
+            overflow: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .serif {
+            font-family: "Playfair Display", Georgia, serif;
+            font-weight: 400;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        section[id] {
+            scroll-margin-top: var(--header-h);
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            width: 100%;
+        }
+
+        /* buttons css */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 28px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            border-radius: 2px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background-color: var(--gold);
+            color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--gold-dark);
+            color: var(--white);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+
+        /* header section */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid #f3f4f6;
+            z-index: 100;
+            padding: 12px 0;
+            display: flex;
+            align-items: center;
+            transition: var(--transition);
+        }
+
+        .header-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-monogram {
+            font-family: "Playfair Display", serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--gold);
+            border-right: 1px solid var(--gold);
+            padding-right: 12px;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-name {
+            font-family: "Playfair Display", serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .desktop-nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav-link {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--primary);
+            position: relative;
+            padding-bottom: 6px;
+            transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--gold);
+            transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-link:hover {
+            color: var(--gold);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .nav-link.active {
+            color: var(--gold);
+        }
+
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* mobile menu */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-end;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width: 32px;
+            height: 32px;
+            z-index: 110;
+            position: relative;
+        }
+
+        .menu-toggle span {
+            display: block;
+            height: 2px;
+            background-color: var(--primary);
+            margin: 3px 0;
+            border-radius: 2px;
+            transition: var(--transition);
+            transform-origin: center;
+        }
+
+        .menu-toggle span:nth-child(1) {
+            width: 28px;
+        }
+        .menu-toggle span:nth-child(2) {
+            width: 20px;
+        }
+        .menu-toggle span:nth-child(3) {
+            width: 24px;
+        }
+
+        /* mobile sidebar */
+        .sidebar-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(10, 28, 42, 0.4);
+            z-index: 120;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .sidebar-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .sidebar {
+            position: fixed;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            max-width: 100%;
+            background-color: var(--white);
+            z-index: 130;
+            transform: translateX(-100%);
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px 32px;
+        }
+
+        .sidebar.active {
+            transform: translateX(0);
+        }
+
+        .sidebar-close {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .sidebar-close i {
+            font-size: 25px;
+            line-height: 1;
+        }
+
+        .sidebar-header {
+            border-bottom: 1px solid var(--cream-dark);
+            padding-bottom: 12px;
+            margin-bottom: 12px;
+        }
+
+        .sidebar-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .sidebar-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            flex-grow: 1;
+            padding-top: 20px;
+        }
+
+        .sidebar-nav-link {
+            font-family: "Playfair Display", serif;
+            font-size: 18px;
+            color: var(--primary);
+        }
+
+        .sidebar-nav-link:hover {
+            color: var(--gold);
+        }
+
+        .sidebar-footer {
+            border-top: 1px solid var(--cream-dark);
+            padding-top: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            align-items: center;
+        }
+
+        /* hero section */
+        .hero {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 50px 0;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(
+                circle at 75% 120%,
+                var(--primary-light) 0%,
+                transparent 50%
+            );
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .hero-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--gold);
+            margin-bottom: 24px;
+        }
+
+        .hero-dot {
+            width: 4px;
+            height: 4px;
+            background-color: var(--gold);
+            border-radius: 50%;
+        }
+
+        .hero-title {
+            font-size: clamp(32px, 5vw, 56px);
+            line-height: 1.15;
+            margin-bottom: 24px;
+        }
+
+        .hero-title span {
+            font-style: italic;
+            font-weight: 300;
+            color: var(--gold-light);
+        }
+
+        .hero-desc {
+            color: #d1d5db;
+            font-size: 16px;
+            font-weight: 300;
+            max-width: 540px;
+            line-height: 1.7;
+            margin-bottom: 40px;
+        }
+
+        .hero-right {
+            display: flex;
+            justify-content: center;
+            position: relative;
+        }
+
+        .hero-right-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 56px;
+            width: 100%;
+            max-width: 380px;
+        }
+
+        .hero-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4/5;
+        }
+
+        .hero-frame-bg {
+            position: absolute;
+            inset: -8px;
+            border: 1px solid rgba(184, 146, 83, 0.3);
+            border-radius: 2px;
+            transform: translate(12px, 12px);
+            pointer-events: none;
+        }
+
+        .hero-img-box {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            background-color: var(--primary-light);
+            overflow: hidden;
+            border-radius: 2px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.85;
+        }
+
+        .hero-badge {
+            position: absolute;
+            bottom: -24px;
+            left: -24px;
+            background-color: var(--primary);
+            border: 1px solid rgba(184, 146, 83, 0.4);
+            padding: 20px;
+            border-radius: 2px;
+            max-width: 210px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-badge-title {
+            color: var(--gold);
+            font-size: 28px;
+            font-weight: 300;
+            display: flex;
+            align-items: baseline;
+            gap: 4px;
+        }
+
+        .hero-badge-title span {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: var(--white);
+            font-weight: 500;
+            letter-spacing: 0.1em;
+        }
+
+        .hero-badge-desc {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-weight: 600;
+            color: #e5e7eb;
+            margin-top: 4px;
+        }
+
+        .hero-badge-footer {
+            margin-top: 12px;
+            padding-top: 8px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 9px;
+            color: #9ca3af;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: start;
+            width: 100%;
+        }
+
+        /* metrics bar */
+        .metrics {
+            background-color: var(--cream);
+            border-bottom: 1px solid var(--cream-dark);
+            padding: 48px 0;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+        }
+
+        .metric-col {
+            padding-left: 24px;
+            border-left: 1px solid var(--cream-dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .metric-col:first-child {
+            border-left: none;
+            padding-left: 0;
+        }
+
+        .metric-val {
+            font-size: clamp(28px, 4vw, 36px);
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .metric-val svg {
+            width: 20px;
+            height: 20px;
+            opacity: 0.6;
+        }
+
+        .metric-label {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--primary);
+            margin-top: 4px;
+        }
+
+        /* about section */
+        .about {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 0.82fr 1.18fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .about-left {
+            position: relative;
+        }
+
+        .about-frame-bg {
+            position: absolute;
+            inset: 0;
+            border: 2px solid var(--gold);
+            transform: translate(16px, 16px);
+            pointer-events: none;
+            border-radius: 2px;
+        }
+
+        .about-img-box {
+            position: relative;
+            background-color: var(--primary);
+            aspect-ratio: 5/6;
+            overflow: hidden;
+            border-radius: 2px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .about-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-right {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .section-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            color: var(--gold);
+        }
+
+        .section-title {
+            font-size: clamp(26px, 4vw, 36px);
+            color: var(--primary);
+            line-height: 1.25;
+        }
+
+        .about-copy {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            color: #4b5563;
+            font-size: 15px;
+            font-weight: 300;
+        }
+
+        .signature-box {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            margin-top: 16px;
+        }
+
+        .sig-serif {
+            font-size: 24px;
+            color: var(--gold-dark);
+            font-style: italic;
+        }
+
+        .sig-title {
+            font-size: 10px;
+            text-transform: uppercase;
+            font-weight: 600;
+            color: var(--text-light);
+            letter-spacing: 0.1em;
+        }
+
+        .about-quote {
+            border-left: 4px solid var(--gold);
+            background-color: var(--cream);
+            padding: 20px;
+            border-radius: 0 2px 2px 0;
+            font-size: 15px;
+            font-style: italic;
+            color: var(--primary);
+        }
+
+        /* legacy section */
+        .legacy {
+            background-color: var(--primary);
+            color: var(--white);
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .legacy-content {
+            padding: clamp(40px, 6vw, 80px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .legacy-desc {
+            color: #d1d5db;
+            font-weight: 300;
+            font-size: 15px;
+        }
+
+        .legacy-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            text-align: center;
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .legacy-val {
+            font-size: clamp(22px, 3vw, 30px);
+            color: var(--gold);
+        }
+
+        .legacy-label {
+            font-size: 9px;
+            text-transform: uppercase;
+            color: #9ca3af;
+            margin-top: 4px;
+            letter-spacing: 0.1em;
+        }
+
+        .legacy-right {
+            position: relative;
+            min-height: 350px;
+        }
+
+        .legacy-right img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.9;
+        }
+
+        /* expertise section */
+        .expertise {
+            background-color: var(--cream);
+            border-top: 1px solid var(--cream-dark);
+            border-bottom: 1px solid var(--cream-dark);
+            padding: 40px 0;
+        }
+
+        .expertise-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .expertise-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .tag {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--white);
+            border: 1px solid #f3f4f6;
+            padding: 12px 36px;
+            border-radius: 2px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--primary);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+            transition: var(--transition);
+        }
+
+        .tag:hover {
+            border-color: rgba(184, 146, 83, 0.5);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .tag-dot {
+            width: 6px;
+            height: 6px;
+            background-color: var(--gold);
+            border-radius: 50%;
+        }
+
+        /* timeline */
+        .timeline-section {
+            padding: 80px 0;
+            background-color: var(--cream);
+            overflow: hidden;
+        }
+
+        .timeline-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .timeline-header h2 {
+            margin-top: 12px;
+        }
+
+        .timeline-header-sub {
+            font-size: 14px;
+            color: var(--text-light);
+            font-weight: 300;
+            max-width: 560px;
+            margin: 12px auto 0;
+        }
+
+        .timeline-layout {
+            max-width: 1060px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 30px 0;
+        }
+
+        .timeline-line {
+            position: absolute;
+            left: 50%;
+            width: 3px;
+            background: #ddd5c8;
+            transform: translateX(-50%);
+            z-index: 1;
+        }
+
+        /* timeline progress */
+        .timeline-progress {
+            position: absolute;
+            left: 50%;
+            width: 3px;
+            background: linear-gradient(
+                to bottom,
+                var(--gold-light),
+                var(--gold)
+            );
+            transform: translateX(-50%);
+            z-index: 2;
+            height: 0;
+        }
+
+        .timeline-item {
+            position: relative;
+            display: flex;
+            align-items: center;
+            margin-bottom: 96px;
+            z-index: 3;
+            opacity: 0.5;
+            transition: opacity 0.5s ease;
+        }
+
+        .timeline-item.active {
+            opacity: 1;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 50px;
+            height: 50px;
+            background-color: var(--white);
+            border: 2px solid #ddd5c8;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            z-index: 4;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .timeline-item.active .timeline-dot {
+            border-color: var(--gold);
+            background-color: var(--gold);
+            color: var(--white);
+            box-shadow: 0 0 0 6px rgba(184, 146, 83, 0.18);
+        }
+
+        .timeline-dot i {
+            font-size: 21px;
+            line-height: 1;
+            --ph-duotone-secondary-opacity: 0.32;
+        }
+
+        .timeline-col-img,
+        .timeline-col-content {
+            width: 50%;
+        }
+
+        .timeline-col-img {
+            padding: 0 48px;
+        }
+
+        .timeline-col-content {
+            padding: 0 48px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Even entries align content left / image right */
+        .timeline-item:nth-child(even) .timeline-col-content {
+            align-items: flex-end;
+            text-align: right;
+        }
+
+        /* Odd entries swap structural directions */
+        .timeline-item:nth-child(odd) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-col-content {
+            align-items: flex-start;
+            text-align: left;
+        }
+
+        .timeline-media {
+            overflow: hidden;
+            border-radius: 4px;
+            border: 1px solid var(--cream-dark);
+            background-color: #e8e1d4;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            transition: all 0.4s ease;
+            max-width: 480px;
+            width: 100%;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-media {
+            margin-left: auto;
+        }
+
+        .timeline-item:nth-child(even) .timeline-media {
+            margin-right: auto;
+        }
+
+        .timeline-media img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            filter: grayscale(1);
+            opacity: 0.85;
+            transition:
+                transform 0.6s ease,
+                opacity 0.4s ease,
+                filter 0.4s ease;
+        }
+
+        .timeline-item.active .timeline-media img {
+            transform: scale(1.03);
+            opacity: 0.95;
+            filter: grayscale(0.2);
+        }
+
+        .timeline-item.active .timeline-media {
+            border-color: rgba(184, 146, 83, 0.45);
+            box-shadow: 0 15px 35px rgba(10, 28, 42, 0.08);
+        }
+
+        .timeline-label-year {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--gold-dark);
+            background-color: var(--cream-dark);
+            padding: 6px 16px;
+            border-radius: 2px;
+            margin-bottom: 12px;
+        }
+
+        .timeline-col-content h4 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.4;
+            margin-bottom: 8px;
+        }
+
+        .timeline-col-content p {
+            font-size: 14px;
+            color: var(--text-light);
+            font-weight: 300;
+            max-width: 420px;
+            line-height: 1.6;
+        }
+
+        /* achievements section */
+        .achievements {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .achievement-card {
+            background-color: var(--cream);
+            border: 1px solid var(--cream-dark);
+            padding: 30px;
+            border-radius: 2px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+
+        .achievement-card:hover {
+            border-color: var(--gold);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .achievement-icon {
+            width: 48px;
+            height: 48px;
+            background-color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            margin-bottom: 24px;
+            border: 1px solid var(--cream-dark);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.01);
+            transition:
+              background-color 0.3s ease,
+              color 0.3s ease,
+              border-color 0.3s ease,
+              transform 0.3s ease;
+        }
+
+        .achievement-card:hover .achievement-icon {
+            background-color: var(--gold);
+            color: var(--white);
+            border-color: var(--gold);
+        }
+
+        .achievement-icon i {
+            font-size: 25px;
+            line-height: 1;
+            --ph-duotone-secondary-opacity: 0.28;
+        }
+
+        .achievement-card h4 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .achievement-card p {
+            font-size: 14px;
+            color: var(--text-light);
+            font-weight: 300;
+            margin-bottom: 24px;
+        }
+
+        .achievement-footer {
+            border-top: 1px solid var(--cream-dark);
+            padding-top: 16px;
+        }
+
+        .achievement-footer-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--gold-dark);
+        }
+
+        .achievement-footer-desc {
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--primary);
+            margin-top: 2px;
+        }
+
+        /* philosopy */
+        .philosophy {
+            background-color: var(--cream);
+            border-top: 1px solid var(--cream-dark);
+            border-bottom: 1px solid var(--cream-dark);
+            padding: 60px 0;
+            overflow: hidden;
+        }
+
+        .philosophy-wrap {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .philosophy-left {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .philosophy-quote {
+            font-size: clamp(20px, 3.5vw, 30px);
+            line-height: 1.5;
+            color: var(--primary);
+        }
+
+        .philosophy-right {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .philosophy-img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2px solid var(--gold);
+            background-color: var(--primary);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+
+        .philosophy-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* awards section */
+        .awards {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+
+        .awards-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .awards-header h2 {
+            margin-top: 12px;
+        }
+
+        .awards-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 32px;
+            text-align: center;
+        }
+
+        .award-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            padding: 16px;
+        }
+
+        .award-icon {
+            color: var(--gold);
+        }
+
+        .award-icon svg {
+            width: 64px;
+            height: 64px;
+        }
+
+        .award-item h5 {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--primary);
+            letter-spacing: 0.05em;
+        }
+
+        .award-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--text-light);
+        }
+
+        /* events section */
+        .events {
+            padding: 80px 0;
+            background-color: var(--cream);
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .events-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        .events-header h2 {
+            margin-top: 12px;
+        }
+
+        .events-header-sub {
+            font-size: 14px;
+            color: var(--text-light);
+            font-weight: 300;
+            max-width: 520px;
+            margin: 12px auto 0;
+        }
+
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .event-card {
+            background-color: var(--white);
+            border: 1px solid var(--cream-dark);
+            overflow: hidden;
+            border-radius: 2px;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            transition: var(--transition);
+        }
+
+        .event-card:hover {
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+            border-color: rgba(184, 146, 83, 0.4);
+            transform: translateY(-4px);
+        }
+
+        .event-img-box {
+            aspect-ratio: 16/10;
+            background-color: var(--primary);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .event-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.9;
+            transition: transform 0.5s ease;
+        }
+
+        .event-card:hover .event-img-box img {
+            transform: scale(1.05);
+        }
+
+        .event-date-chip {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background-color: rgba(10, 28, 42, 0.92);
+            border: 1px solid rgba(184, 146, 83, 0.5);
+            color: var(--gold-light);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 8px 14px;
+            border-radius: 2px;
+            z-index: 2;
+        }
+
+        .event-body {
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .event-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+        }
+
+        .event-meta .category {
+            color: var(--gold);
+        }
+
+        .event-body h4 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--primary);
+            line-height: 1.4;
+            transition: color 0.3s ease;
+        }
+
+        .event-card:hover .event-body h4 {
+            color: var(--gold-dark);
+        }
+
+        .event-footer {
+            margin-top: auto;
+            padding-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .event-footer svg {
+            width: 15px;
+            height: 15px;
+            color: var(--gold);
+            flex-shrink: 0;
+        }
+
+        .event-venue {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-light);
+        }
+
+        .event-footer-line {
+            flex-grow: 1;
+            height: 1px;
+            background-color: var(--cream-dark);
+        }
+
+        /* address section */
+        .address-section {
+            position: relative;
+            padding: 160px 24px;
+            background:
+                linear-gradient(rgba(9, 22, 35, 0.4), rgba(9, 22, 35, 0.6)),
+                url("https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/b4/fb/ca/de-plus-pres.jpg?w=1400&h=-1&s=1")
+                    center center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .address-wrap {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            width: 100%;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .address-card {
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 60px 40px;
+            border-radius: 4px;
+            width: 100%;
+            max-width: 700px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+            background: rgba(10, 28, 42, 0.4);
+            backdrop-filter: blur(2px);
+            -webkit-backdrop-filter: blur(2px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+        }
+
+        .address-icon {
+            width: 78px;
+            height: 78px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+
+        .address-icon i {
+            font-size: 36px;
+            line-height: 1;
+            --ph-duotone-secondary-opacity: 0.28;
+        }
+
+        .address-subtext {
+            font-size: 11px;
+            color: var(--gold-light);
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .address-text {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(28px, 4.5vw, 44px);
+            color: #fff;
+            line-height: 1.3;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .address-divider {
+            width: 60px;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.35);
+        }
+
+        .address-location {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.85);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 100px 60px 40px;
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border-top: 2px solid var(--gold);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+            gap: 64px;
+            margin-bottom: 64px;
+        }
+
+        .footer-identity {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer-monogram {
+            font-family: "Playfair Display", serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--gold);
+            border-right: 1px solid rgba(184, 146, 83, 0.3);
+            padding-right: 12px;
+        }
+
+        .footer-logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-logo-name {
+            font-family: "Playfair Display", serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--white);
+        }
+
+        .footer-logo-title {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .footer-identity p {
+            font-size: 15px;
+            color: #9ca3af;
+            font-weight: 300;
+            line-height: 1.7;
+        }
+
+        .footer-col h5 {
+            font-size: 16px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--gold);
+            letter-spacing: 0.15em;
+            margin-bottom: 15px;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-links a {
+            font-size: 15px;
+            color: #d1d5db;
+            position: relative;
+            padding-bottom: 4px;
+            display: inline-block;
+        }
+
+        .footer-links a::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: var(--gold);
+            transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .footer-links a:hover {
+            color: var(--gold-light);
+        }
+
+        .footer-links a:hover::after {
+            width: 100%;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-link {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #d1d5db;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+            transform: translateY(-2px);
+        }
+
+        .social-link svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 32px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 12px;
+            color: #9ca3af;
+            font-weight: 400;
+        }
+
+        /* reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition:
+                opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+                transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.in-view {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* go to top button */
+        .back-to-top {
+            position: fixed;
+            right: 32px;
+            bottom: 32px;
+            width: 54px;
+            height: 54px;
+            border: none;
+            border-radius: 50%;
+            background: var(--primary);
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px) scale(0.9);
+            transition:
+                opacity 0.35s ease,
+                transform 0.35s ease,
+                visibility 0.35s ease,
+                background-color 0.3s ease;
+            z-index: 300;
+        }
+
+        .back-to-top:hover {
+            background: var(--gold);
+            color: var(--primary);
+            transform: translateY(-4px);
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0) scale(1);
+        }
+
+        .back-to-top i {
+            font-size: 23px;
+            line-height: 1;
+        }
+
+        /* responsive */
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+
+            .hero-right {
+                justify-content: flex-start;
+                padding-left: 24px;
+            }
+
+            .metrics-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+
+            .metric-col {
+                border-left: none;
+                padding-left: 0;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+
+            .about-left {
+                max-width: 480px;
+            }
+
+            .legacy {
+                grid-template-columns: 1fr;
+            }
+
+            .achievements-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .philosophy-wrap {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .philosophy-right {
+                justify-content: flex-start;
+            }
+
+            .awards-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .events-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 48px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .desktop-nav {
+                display: none;
+            }
+
+            .hero-meta {
+                gap: 6px;
+                font-size: 9px;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .timeline-line,
+            .timeline-progress {
+                left: 20px;
+                transform: none;
+            }
+
+            .timeline-item {
+                flex-direction: column !important;
+                align-items: flex-start;
+                padding-left: 52px;
+                margin-bottom: 64px;
+            }
+
+            .timeline-dot {
+                left: 20px;
+                top: 24px;
+                transform: translate(-50%, 0);
+                width: 36px;
+                height: 36px;
+            }
+
+            .timeline-col-img,
+            .timeline-col-content {
+                width: 100%;
+                padding: 0;
+                text-align: left !important;
+                align-items: flex-start !important;
+            }
+
+            .timeline-col-content {
+                order: 1;
+                margin-bottom: 20px;
+            }
+
+            .timeline-col-img {
+                order: 2;
+            }
+
+            .timeline-media {
+                margin: 0 !important;
+                max-width: 100%;
+            }
+
+            .timeline-media img {
+                height: 200px;
+            }
+
+            .achievements-grid,
+            .events-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .awards-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .address-section {
+                padding: 80px 16px;
+            }
+
+            .address-card {
+                padding: 40px 20px;
+            }
+
+            .address-text {
+                font-size: 24px;
+            }
+
+            footer {
+                padding: 60px 20px 20px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                margin-bottom: 20px;
+            }
+
+            .footer-bottom {
+                width: 100%;
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+
+            .back-to-top {
+                width: 46px;
+                height: 46px;
+                right: 18px;
+                bottom: 18px;
+            }
+
+            .back-to-top i {
+                font-size: 19px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+
+        .timeline-quote {
+            max-width: 760px;
+            margin: 80px auto 0;
+            padding: 0 24px;
+        }
+
+        .quote-card {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 56px 48px;
+            border-radius: 4px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(10, 28, 42, 0.15);
+            border: 1px solid rgba(184, 146, 83, 0.15);
+            text-align: center;
+        }
+
+        .quote-card-mark {
+            position: absolute;
+            top: -10px;
+            left: 24px;
+            font-size: 120px;
+            color: var(--gold);
+            opacity: 0.12;
+            font-family: "Playfair Display", serif;
+            line-height: 1;
+        }
+
+        .quote-card-text {
+            font-family: "Playfair Display", Georgia, serif;
+            font-style: italic;
+            font-size: clamp(18px, 2.5vw, 24px);
+            line-height: 1.6;
+            color: #f3f4f6;
+            margin-bottom: 24px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .quote-card-footer {
+            display: inline-block;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            padding-top: 12px;
+            margin-top: 8px;
+        }
+
+        .quote-card-sig {
+            font-size: 16px;
+            color: var(--gold-light);
+            font-style: italic;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+        }
+    
+        /* Profile implementation additions */
+        .profile-kicker {
+            margin-top: 18px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .profile-pill {
+            border: 1px solid rgba(184,146,83,.38);
+            color: var(--gold-light);
+            background: rgba(255,255,255,.035);
+            padding: 7px 11px;
+            border-radius: 999px;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+        }
+        .about-detail-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0,1fr));
+            gap: 12px;
+            margin-top: 4px;
+        }
+        .about-detail {
+            background: var(--cream);
+            border: 1px solid var(--cream-dark);
+            padding: 14px 16px;
+            border-radius: 2px;
+        }
+        .about-detail b {
+            display: block;
+            color: var(--primary);
+            font-size: 12px;
+            margin-bottom: 3px;
+        }
+        .about-detail span {
+            color: var(--text-light);
+            font-size: 12px;
+        }
+        .engagement-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 22px;
+        }
+
+        .engagement-item {
+            grid-column: span 2;
+            position: relative;
+            min-height: 210px;
+            padding: 30px 24px;
+
+            background: var(--cream);
+            border: 1px solid var(--cream-dark);
+            border-radius: 3px;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+            gap: 10px;
+
+            transition: var(--transition);
+            overflow: hidden;
+        }
+
+        .engagement-item:nth-child(4) {
+            grid-column: 2 / span 2;
+        }
+
+        .engagement-item:nth-child(5) {
+            grid-column: 4 / span 2;
+        }
+
+        .engagement-item::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 3px;
+            background: var(--gold);
+            transition: width 0.35s ease;
+        }
+
+        .engagement-item:hover {
+            transform: translateY(-5px);
+            border-color: rgba(184, 146, 83, 0.55);
+            box-shadow: 0 16px 35px rgba(10, 28, 42, 0.07);
+        }
+
+        .engagement-item:hover::before {
+            width: 100%;
+        }
+
+        .engagement-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: var(--white);
+            border: 1px solid var(--cream-dark);
+            color: var(--gold);
+
+            margin-bottom: 4px;
+
+            transition: var(--transition);
+        }
+
+        .engagement-icon i {
+            font-size: 26px;
+            line-height: 1;
+            --ph-duotone-secondary-opacity: 0.28;
+        }
+
+        .engagement-item:hover .engagement-icon {
+            background: var(--gold);
+            border-color: var(--gold);
+            color: var(--white);
+        }
+
+        .engagement-item span {
+            color: var(--gold-dark);
+            font-size: 10px;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+        }
+
+        .engagement-item strong {
+            color: var(--primary);
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.45;
+        }
+        .address-card .address-subtitle {
+            color: rgba(255,255,255,.72);
+            font-size: 13px;
+            max-width: 520px;
+        }
+        @media (max-width: 900px) {
+            .engagement-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .engagement-item,
+            .engagement-item:nth-child(4),
+            .engagement-item:nth-child(5) {
+                grid-column: auto;
+            }
+
+            .engagement-item:last-child {
+                grid-column: 1 / -1;
+                max-width: calc(50% - 11px);
+                width: 100%;
+                justify-self: center;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .about-detail-grid,
+            .profile-kicker { gap: 7px; }
+            .profile-pill { font-size: 9px; }
+            .engagement-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .engagement-item,
+            .engagement-item:last-child {
+                grid-column: auto;
+                max-width: none;
+                width: 100%;
+            }
+
+            .engagement-item {
+                min-height: 180px;
+                padding: 26px 20px;
+            }
+        }
+        /* image brand logo */
+        .brand-logo-img {
+            display: block;
+            width: auto;
+            max-width: 100%;
+            object-fit: contain;
+        }
+
+        .header-brand-logo {
+            height: 80px;
+            width: auto;
+            max-width: 330px;
+        }
+
+        .sidebar-brand-logo {
+            width: min(285px, 82vw);
+            height: auto;
+        }
+
+        .footer-brand-logo {
+            width: min(330px, 100%);
+            height: auto;
+        }
+
+        .footer-logo--image,
+        .sidebar-logo--image,
+        .logo--image {
+            line-height: 0;
+        }
+
+        .logo--image {
+            min-width: 240px;
+        }
+
+        /* enhanced education */
+        .education-section {
+            padding: 88px 0;
+            background:
+                radial-gradient(circle at 8% 10%, rgba(184,146,83,.08), transparent 28%),
+                linear-gradient(180deg, var(--white) 0%, #fcfbf8 100%);
+            border-top: 1px solid var(--cream-dark);
+            border-bottom: 1px solid var(--cream-dark);
+        }
+
+        .education-head {
+            display: grid;
+            grid-template-columns: .82fr 1.18fr;
+            gap: 64px;
+            align-items: end;
+            margin-bottom: 44px;
+        }
+
+        .education-head-copy {
+            color: var(--text-light);
+            font-size: 14px;
+            font-weight: 300;
+            line-height: 1.8;
+            max-width: 620px;
+        }
+
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .education-card {
+            position: relative;
+            display: grid;
+            grid-template-columns: 58px 1fr;
+            gap: 20px;
+            align-items: start;
+            min-height: 174px;
+            padding: 28px;
+            background: rgba(255,255,255,.92);
+            border: 1px solid var(--cream-dark);
+            border-radius: 4px;
+            overflow: hidden;
+            transition: var(--transition);
+            box-shadow: 0 10px 30px rgba(10,28,42,.025);
+        }
+
+        .education-card::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 3px;
+            height: 0;
+            background: var(--gold);
+            transition: height .35s ease;
+        }
+
+        .education-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(184,146,83,.55);
+            box-shadow: 0 18px 38px rgba(10,28,42,.07);
+        }
+
+        .education-card:hover::after {
+            height: 100%;
+        }
+
+        .education-icon {
+            width: 58px;
+            height: 58px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(184,146,83,.35);
+            background: var(--cream);
+            color: var(--gold-dark);
+            border-radius: 50%;
+        }
+
+        .education-icon i {
+            font-size: 27px;
+        }
+
+        .education-type {
+            display: block;
+            margin-bottom: 7px;
+            color: var(--gold-dark);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+        }
+
+        .education-card h3 {
+            color: var(--primary);
+            font-size: 19px;
+            line-height: 1.35;
+            margin-bottom: 8px;
+        }
+
+        .education-card p {
+            color: var(--text-light);
+            font-size: 12px;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        .education-feature {
+            margin-top: 24px;
+            padding: 22px 26px;
+            border-left: 3px solid var(--gold);
+            background: var(--primary);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .education-feature i {
+            color: var(--gold-light);
+            font-size: 30px;
+            flex-shrink: 0;
+        }
+
+        .education-feature strong {
+            display: block;
+            font-family: "Playfair Display", serif;
+            font-size: 17px;
+            font-weight: 500;
+            margin-bottom: 2px;
+        }
+
+        .education-feature span {
+            display: block;
+            color: #cfd6dc;
+            font-size: 11px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 980px) {
+            .header-brand-logo { height: 48px; max-width: 275px; }
+            .logo--image { min-width: 210px; }
+            .education-head { grid-template-columns: 1fr; gap: 16px; }
+        }
+
+        @media (max-width: 768px) {
+            .header-brand-logo { height: 46px; max-width: 245px; }
+            .logo--image { min-width: 0; }
+            .education-section { padding: 64px 0; }
+            .education-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 480px) {
+            .header-brand-logo { height: 40px; max-width: 215px; }
+            .sidebar-brand-logo { width: min(240px, 78vw); }
+            .education-card {
+                grid-template-columns: 48px 1fr;
+                gap: 15px;
+                padding: 22px 18px;
+            }
+            .education-icon {
+                width: 48px;
+                height: 48px;
+            }
+            .education-icon i { font-size: 23px; }
+            .education-feature { align-items: flex-start; }
+        }
+
+    
+
+        /* media archive */
+        .site-photo {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .media-archive {
+            position: relative;
+            padding: 96px 0 104px;
+            background:
+                radial-gradient(circle at 8% 12%, rgba(184, 146, 83, 0.10), transparent 28%),
+                linear-gradient(180deg, #fbfaf8 0%, var(--cream) 100%);
+            border-top: 1px solid var(--cream-dark);
+            overflow: hidden;
+        }
+
+        .media-archive::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 1px;
+            height: 76px;
+            background: linear-gradient(to bottom, var(--gold), transparent);
+            opacity: .6;
+        }
+
+        .media-archive-head {
+            max-width: 760px;
+            margin: 0 auto 52px;
+            text-align: center;
+        }
+
+        .media-archive-head .section-title { margin-top: 12px; }
+
+        .media-archive-copy {
+            margin: 16px auto 0;
+            max-width: 620px;
+            color: var(--text-light);
+            font-size: 14px;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .media-countline {
+            margin-top: 22px;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--gold-dark);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .15em;
+            text-transform: uppercase;
+        }
+
+        .media-countline::before,
+        .media-countline::after {
+            content: "";
+            width: 34px;
+            height: 1px;
+            background: rgba(184, 146, 83, .42);
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(12, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .photo-card {
+            position: relative;
+            grid-column: span 3;
+            aspect-ratio: 4 / 5;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            background: var(--primary);
+            cursor: zoom-in;
+            padding: 0;
+            font: inherit;
+            color: inherit;
+            isolation: isolate;
+            box-shadow: 0 12px 28px rgba(10, 28, 42, .06);
+            transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease, border-color .35s ease;
+        }
+
+        .photo-card:nth-child(8n + 1),
+        .photo-card:nth-child(8n + 6) {
+            grid-column: span 6;
+            aspect-ratio: 16 / 9;
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .75s cubic-bezier(.2,.8,.2,1), filter .5s ease;
+        }
+
+        .photo-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(5,14,21,.72), transparent 55%);
+            opacity: .62;
+            transition: opacity .35s ease;
+            z-index: 1;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(184,146,83,.5);
+            box-shadow: 0 22px 44px rgba(10, 28, 42, .14);
+        }
+
+        .photo-card:hover img { transform: scale(1.045); }
+        .photo-card:hover::after { opacity: .82; }
+
+        .photo-card-meta {
+            position: absolute;
+            left: 18px;
+            right: 18px;
+            bottom: 16px;
+            z-index: 2;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 12px;
+            color: white;
+        }
+
+        .photo-card-index {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .photo-card-index small {
+            color: var(--gold-light);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+        }
+
+        .photo-card-index strong {
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: 17px;
+            font-weight: 500;
+        }
+
+        .photo-card-open {
+            width: 36px;
+            height: 36px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(255,255,255,.35);
+            border-radius: 50%;
+            background: rgba(10,28,42,.35);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+
+        .photo-card-open i { font-size: 17px; }
+
+        .media-load-wrap {
+            margin-top: 42px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .media-load-btn {
+            min-width: 210px;
+            min-height: 52px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 11px;
+            padding: 14px 26px;
+            border: 1px solid rgba(10,28,42,.18);
+            background: transparent;
+            color: var(--primary);
+            font: inherit;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .media-load-btn:hover {
+            background: var(--primary);
+            color: var(--gold-light);
+            border-color: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(10,28,42,.12);
+        }
+
+        .media-load-btn i { font-size: 17px; }
+
+        .media-progress-text {
+            color: var(--text-muted);
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: .08em;
+        }
+
+        .video-stage {
+            margin-top: 84px;
+            position: relative;
+            padding: 54px;
+            background:
+                radial-gradient(circle at 82% 10%, rgba(184,146,83,.16), transparent 34%),
+                var(--primary);
+            border: 1px solid rgba(184,146,83,.28);
+            box-shadow: 0 30px 60px rgba(10,28,42,.16);
+        }
+
+        .video-stage-head {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 28px;
+            margin-bottom: 34px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid rgba(255,255,255,.1);
+        }
+
+        .video-stage-head h3 {
+            margin-top: 8px;
+            color: var(--white);
+            font-size: clamp(24px, 3vw, 34px);
+        }
+
+        .video-stage-copy {
+            max-width: 430px;
+            color: #aab2bb;
+            font-size: 13px;
+            font-weight: 300;
+            line-height: 1.7;
+            text-align: right;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0,1fr));
+            gap: 18px;
+        }
+
+        .video-card {
+            position: relative;
+            aspect-ratio: 16/10;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,.12);
+            background: #050e15;
+            cursor: pointer;
+            padding: 0;
+            font: inherit;
+            color: inherit;
+            transition: transform .4s ease, border-color .4s ease, box-shadow .4s ease;
+        }
+
+        .video-card video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: .8;
+            transition: transform .65s ease, opacity .35s ease;
+            pointer-events: none;
+        }
+
+        .video-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(5,14,21,.78), rgba(5,14,21,.05) 70%);
+        }
+
+        .video-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(184,146,83,.55);
+            box-shadow: 0 18px 36px rgba(0,0,0,.24);
+        }
+
+        .video-card:hover video { transform: scale(1.035); opacity: .95; }
+
+        .video-play {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            display: grid;
+            place-items: center;
+        }
+
+        .video-play span {
+            width: 56px;
+            height: 56px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(255,255,255,.38);
+            border-radius: 50%;
+            background: rgba(10,28,42,.5);
+            color: white;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            transition: transform .35s ease, background .35s ease, border-color .35s ease;
+        }
+
+        .video-card:hover .video-play span {
+            transform: scale(1.08);
+            background: var(--gold);
+            border-color: var(--gold);
+            color: var(--primary);
+        }
+
+        .video-play i { font-size: 21px; margin-left: 2px; }
+
+        .video-card-label {
+            position: absolute;
+            z-index: 3;
+            left: 16px;
+            bottom: 14px;
+            color: white;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .13em;
+            text-transform: uppercase;
+        }
+
+        .video-stage .media-load-btn {
+            border-color: rgba(255,255,255,.2);
+            color: var(--gold-light);
+        }
+
+        .video-stage .media-load-btn:hover {
+            background: var(--gold);
+            color: var(--primary);
+            border-color: var(--gold);
+        }
+
+        .video-stage .media-progress-text { color: #7f8a95; }
+
+        .media-empty {
+            grid-column: 1 / -1;
+            padding: 44px 24px;
+            text-align: center;
+            border: 1px dashed rgba(184,146,83,.35);
+            color: var(--text-light);
+            font-size: 13px;
+        }
+
+        .video-stage .media-empty { color: #aab2bb; }
+
+        .media-lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 34px 88px;
+            background: rgba(3,9,14,.94);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity .28s ease, visibility .28s ease;
+        }
+
+        .media-lightbox.open { opacity: 1; visibility: visible; }
+        body.media-open { overflow: hidden; }
+
+        .lightbox-stage {
+            position: relative;
+            width: min(1180px, 100%);
+            height: min(82vh, 820px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lightbox-stage img,
+        .lightbox-stage video {
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            box-shadow: 0 30px 70px rgba(0,0,0,.4);
+        }
+
+        .lightbox-stage video { width: min(1100px, 100%); }
+
+        .lightbox-close,
+        .lightbox-nav {
+            position: absolute;
+            z-index: 3;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(255,255,255,.18);
+            background: rgba(255,255,255,.06);
+            color: white;
+            cursor: pointer;
+            transition: background .3s ease, color .3s ease, border-color .3s ease, transform .3s ease;
+        }
+
+        .lightbox-close:hover,
+        .lightbox-nav:hover {
+            background: var(--gold);
+            color: var(--primary);
+            border-color: var(--gold);
+        }
+
+        .lightbox-close {
+            top: 22px;
+            right: 24px;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+        }
+
+        .lightbox-close i { font-size: 22px; }
+
+        .lightbox-nav {
+            top: 50%;
+            width: 48px;
+            height: 70px;
+            transform: translateY(-50%);
+        }
+
+        .lightbox-nav:hover { transform: translateY(-50%) scale(1.04); }
+        .lightbox-prev { left: 24px; }
+        .lightbox-next { right: 24px; }
+        .lightbox-nav i { font-size: 22px; }
+
+        .lightbox-info {
+            position: absolute;
+            left: 50%;
+            bottom: 20px;
+            transform: translateX(-50%);
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 9px 14px;
+            border: 1px solid rgba(255,255,255,.12);
+            background: rgba(5,14,21,.55);
+            color: #d1d5db;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+
+        .lightbox-info strong { color: var(--gold-light); font-weight: 700; }
+
+        @media (max-width: 1024px) {
+            .photo-card { grid-column: span 6; }
+            .photo-card:nth-child(8n + 1),
+            .photo-card:nth-child(8n + 6) { grid-column: span 12; }
+            .video-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+            .video-stage { padding: 40px 30px; }
+            .media-lightbox { padding: 30px 72px; }
+        }
+
+        @media (max-width: 680px) {
+            .media-archive { padding: 72px 0 78px; }
+            .media-archive-head { margin-bottom: 34px; }
+            .photo-grid { gap: 10px; }
+            .photo-card,
+            .photo-card:nth-child(8n + 1),
+            .photo-card:nth-child(8n + 6) {
+                grid-column: span 12;
+                aspect-ratio: 4/3;
+            }
+            .video-stage {
+                margin-top: 58px;
+                padding: 30px 16px;
+                margin-left: -8px;
+                margin-right: -8px;
+            }
+            .video-stage-head {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 10px;
+            }
+            .video-stage-copy { text-align: left; }
+            .video-grid { grid-template-columns: 1fr; }
+            .media-lightbox { padding: 72px 14px 78px; }
+            .lightbox-stage { height: 72vh; }
+            .lightbox-close { top: 14px; right: 14px; }
+            .lightbox-nav {
+                top: auto;
+                bottom: 16px;
+                width: 44px;
+                height: 44px;
+                border-radius: 50%;
+                transform: none;
+            }
+            .lightbox-nav:hover { transform: scale(1.04); }
+            .lightbox-prev { left: 18px; }
+            .lightbox-next { right: 18px; }
+            .lightbox-info { bottom: 18px; max-width: 58%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        }
+    </style>
+</head>
+<body>
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+    <aside id="sidebar" class="sidebar" aria-label="Mobile navigation">
+        <button id="sidebar-close" class="sidebar-close" aria-label="Close menu">
+            <i class="ph ph-x" aria-hidden="true"></i>
+        </button>
+        <div class="sidebar-header">
+            <a href="#hero" class="sidebar-logo sidebar-logo--image sidebar-link" aria-label="Rajendra Singh Shekhawat home">
+                <img
+                    class="brand-logo-img sidebar-brand-logo"
+                    src="assets/logo.png"
+                    alt="Rajendra Singh Shekhawat"
+                />
+            </a>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#about" class="sidebar-nav-link sidebar-link">Profile</a>
+            <a href="#honours-recognition" class="sidebar-nav-link sidebar-link">Recognition`</a>
+            <a href="#journey" class="sidebar-nav-link sidebar-link">Journey</a>
+            <a href="#achievements" class="sidebar-nav-link sidebar-link">Assignments</a>
+            <a href="#events" class="sidebar-nav-link sidebar-link">Global Exposure</a>
+            <a href="#media" class="sidebar-nav-link sidebar-link">Media Archive</a>
+            <a href="#address" class="sidebar-nav-link sidebar-link">Address</a>
+        </nav>
+        <div class="sidebar-footer">
+            <span style="font-size:9px;text-transform:uppercase;letter-spacing:.15em;text-align:center;color:var(--text-muted);font-weight:500;">Leadership · Governance · Public Service</span>
+        </div>
+    </aside>
+
+    <header>
+        <div class="container header-wrap">
+            <a href="#hero" class="logo logo--image" aria-label="Rajendra Singh Shekhawat home">
+                <img
+                    class="brand-logo-img header-brand-logo"
+                    src="assets/logo.png"
+                    alt="Rajendra Singh Shekhawat"
+                />
+            </a>
+            <nav class="desktop-nav" aria-label="Primary navigation">
+                <a href="#about" class="nav-link" data-section="about">Profile</a>
+                <a href="#honours-recognition" class="nav-link" data-section="honours-recognition">Recognition</a>
+                <a href="#journey" class="nav-link" data-section="journey">Journey</a>
+                <a href="#achievements" class="nav-link" data-section="achievements">Assignments</a>
+                <a href="#events" class="nav-link" data-section="events">Global Exposure</a>
+                <a href="#media" class="nav-link" data-section="media">Media</a>
+                <a href="#address" class="nav-link" data-section="address">Address</a>
+            </nav>
+            <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-left">
+                    <div class="hero-meta">
+                        <span>Governance</span><span class="hero-dot"></span><span>Public Service</span><span class="hero-dot"></span><span>Rajasthan</span>
+                    </div>
+                    <h1 class="hero-title serif">A Journey of <span>Leadership, Governance</span> & Public Service</h1>
+                    <p class="hero-desc">Shri Rajendra Singh Shekhawat is a Rajasthan Cadre IAS officer of the 2010 promotion batch, with more than three decades of administrative experience spanning district governance, urban administration, rural development, revenue, civil supplies and state-level responsibilities.</p>
+                    <div class="profile-kicker" aria-label="Profile highlights">
+                        <span class="profile-pill">Rajasthan Cadre</span>
+                        <span class="profile-pill">IAS 2010 · Promotion</span>
+                        <span class="profile-pill">RAS to IAS Journey</span>
+                    </div>
+                    <div class="hero-actions" style="margin-top:34px;">
+                        <a href="#journey" class="btn btn-primary">Explore Career Journey</a>
+                        <a href="#achievements" class="btn btn-outline">Major Assignments</a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-right-wrap">
+                        <div class="hero-frame">
+                            <div class="hero-frame-bg"></div>
+                            <div class="hero-img-box">
+                                <img class="site-photo" src="assets/web/1786704656952.jpg" alt="Rajendra Singh Shekhawat" loading="eager" decoding="async" />
+                            </div>
+                            <div class="hero-badge">
+                                <div class="hero-badge-title serif">30+ <span>Years</span></div>
+                                <div class="hero-badge-desc">Administrative Experience</div>
+                                <div class="hero-badge-footer">Field administration + State-level leadership</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="metrics" aria-label="Profile metrics">
+            <div class="container metrics-grid">
+                <div class="metric-col"><div class="metric-val serif">2010</div><div class="metric-label">IAS Promotion Batch</div></div>
+                <div class="metric-col"><div class="metric-val serif">30+</div><div class="metric-label">Years in Administration</div></div>
+                <div class="metric-col"><div class="metric-val serif">7+</div><div class="metric-label">Administrative Domains</div></div>
+                <div class="metric-col"><div class="metric-val serif">RJ</div><div class="metric-label">Rajasthan Cadre</div></div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-grid">
+                <div class="about-left">
+                    <div class="about-frame-bg"></div>
+                    <div class="about-img-box">
+                        <img class="site-photo" src="assets/web/1786704656932.jpg" alt="Rajendra Singh Shekhawat" loading="lazy" decoding="async" />
+                    </div>
+                </div>
+                <div class="about-right">
+                    <span class="section-label">Profile</span>
+                    <h2 class="section-title serif">Three Decades Across Field Administration & State Governance</h2>
+                    <div class="about-copy">
+                        <p>Shri Rajendra Singh Shekhawat's administrative career has included responsibilities across district administration, revenue, municipal governance, rural development, food and civil supplies, departmental enquiries, protocol and general administration.</p>
+                        <p>His service journey began in Rajasthan's field administration and later included senior assignments in Jaipur, Kota, Karauli and Shahpura, together with state-secretariat and departmental leadership roles.</p>
+                    </div>
+                    <div class="about-detail-grid">
+                        <div class="about-detail"><b>Date of Birth</b><span>17 July 1965</span></div>
+                        <div class="about-detail"><b>Home Village</b><span>Sonthali, Jhunjhunu, Rajasthan</span></div>
+                        <div class="about-detail"><b>Service</b><span>Indian Administrative Service</span></div>
+                        <div class="about-detail"><b>Cadre / Batch</b><span>Rajasthan · 2010 Promotion Batch</span></div>
+                    </div>
+                    <div class="signature-box">
+                        <span class="sig-serif serif">Rajendra Singh Shekhawat</span>
+                        <span class="sig-title">Former IAS Officer · Rajasthan Cadre</span>
+                    </div>
+                    <div class="about-quote">A public-service profile shaped by field experience, institutional responsibility and long-term engagement with governance in Rajasthan.</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="legacy">
+            <div class="legacy-content">
+                <span class="section-label">Administrative Breadth</span>
+                <h2 class="section-title serif" style="color:var(--white);">From Grassroots Administration to State-Level Leadership</h2>
+                <p class="legacy-desc">The career record spans subdivisions, district-level administration, Zila Parishad leadership, municipal administration, state departments and major regional responsibilities.</p>
+                <div class="legacy-metrics">
+                    <div><div class="legacy-val serif">District</div><div class="legacy-label">Administration</div></div>
+                    <div><div class="legacy-val serif">Urban</div><div class="legacy-label">Governance</div></div>
+                    <div><div class="legacy-val serif">State</div><div class="legacy-label">Leadership</div></div>
+                </div>
+            </div>
+            <div class="legacy-right">
+                <img class="site-photo" src="assets/web/1786704656896.jpg" alt="Rajendra Singh Shekhawat during public service" loading="lazy" decoding="async" />
+            </div>
+        </section>
+
+        <section id="honours-recognition" class="expertise">
+            <div class="container expertise-wrap">
+                <span class="section-label">Honours & Recognition</span>
+
+                <div class="expertise-tags">
+                    <div class="tag">
+                        <span class="tag-dot"></span>
+                        National Recognition for Administrative Excellence
+                    </div>
+
+                    <div class="tag">
+                        <span class="tag-dot"></span>
+                        State-Level Award for Excellence in Governance
+                    </div>
+
+                    <div class="tag">
+                        <span class="tag-dot"></span>
+                        NITI Aayog Recognition
+                    </div>
+
+                    <div class="tag">
+                        <span class="tag-dot"></span>
+                        Excellence in Smart City & Urban Development
+                    </div>
+
+                    <div class="tag">
+                        <span class="tag-dot"></span>
+                        Excellence in Medical & Health Administration
+                    </div>
+
+                    <div class="tag">
+                        <span class="tag-dot"></span>
+                        Swachh Bharat Mission Recognition
+                    </div>
+
+                    <div class="tag">
+                        <span class="tag-dot"></span>
+                        Excellence in Rural Development & Panchayati Raj
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="journey" class="timeline-section">
+            <div class="container timeline-header">
+                <span class="section-label">Career Journey</span>
+                <h2 class="section-title serif">A Career Across Rajasthan Administration</h2>
+                <p class="timeline-header-sub">Selected milestones across a long career in Rajasthan administration, from early field assignments to district and state-level leadership.</p>
+            </div>
+            <div class="container timeline-layout">
+                <div id="timeline-wrapper" class="timeline">
+                    <div class="timeline-line"></div>
+                    <span class="timeline-progress" id="timeline-progress"></span>
+
+                    <article class="timeline-item">
+                        <div class="timeline-col-img"><div class="timeline-media"><img class="site-photo" data-feature-media="3" alt="Career journey photograph" loading="lazy" decoding="async" /></div></div>
+                        <div class="timeline-dot" aria-hidden="true"><i class="ph-duotone ph-buildings"></i></div>
+                        <div class="timeline-col-content"><span class="timeline-label-year">1991</span><h4>Assistant Collector & Executive Magistrate, Churu</h4><p>An early field-administration assignment in Rajasthan, marking the beginning of a long career across district and state responsibilities.</p></div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-col-img"><div class="timeline-media"><img class="site-photo" data-feature-media="4" alt="Career journey photograph" loading="lazy" decoding="async" /></div></div>
+                        <div class="timeline-dot" aria-hidden="true"><i class="ph-duotone ph-map-trifold"></i></div>
+                        <div class="timeline-col-content"><span class="timeline-label-year">1992–1994</span><h4>Development & Executive Magistracy</h4><p>Served as Vikas Adhikari, Bhinmal (Jalore), followed by ACEM, Uniyara (Tonk).</p></div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-col-img"><div class="timeline-media"><img class="site-photo" data-feature-media="5" alt="Career journey photograph" loading="lazy" decoding="async" /></div></div>
+                        <div class="timeline-dot" aria-hidden="true"><i class="ph-duotone ph-scales"></i></div>
+                        <div class="timeline-col-content"><span class="timeline-label-year">1994–2000</span><h4>Sub-Divisional Officer Assignments</h4><p>Served as SDM in Bhilwara, Churu and Girwa (Udaipur), strengthening experience in subdivision-level governance and field administration.</p></div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-col-img"><div class="timeline-media"><img class="site-photo" data-feature-media="6" alt="Career journey photograph" loading="lazy" decoding="async" /></div></div>
+                        <div class="timeline-dot" aria-hidden="true"><i class="ph-duotone ph-buildings"></i></div>
+                        <div class="timeline-col-content"><span class="timeline-label-year">2000–2004</span><h4>Udaipur: Supplies, ADM & Excise</h4><p>Held responsibilities including District Supply Officer, Additional Collector & ADM (City), District Excise Officer and Project Manager, SC Development Corporation.</p></div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-col-img"><div class="timeline-media"><img class="site-photo" data-feature-media="7" alt="Career journey photograph" loading="lazy" decoding="async" /></div></div>
+                        <div class="timeline-dot" aria-hidden="true"><i class="ph-duotone ph-users-three"></i></div>
+                        <div class="timeline-col-content"><span class="timeline-label-year">2004–2009</span><h4>Additional Collector / ADM & Zila Parishad Leadership</h4><p>Served as Additional Collector & ADM in Chittorgarh and Bhilwara, and later as Chief Executive Officer, Zila Parishad, Udaipur.</p></div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-col-img"><div class="timeline-media"><img class="site-photo" data-feature-media="8" alt="Career journey photograph" loading="lazy" decoding="async" /></div></div>
+                        <div class="timeline-dot" aria-hidden="true"><i class="ph-duotone ph-certificate"></i></div>
+                        <div class="timeline-col-content"><span class="timeline-label-year">2010–2014</span><h4>IAS Promotion & State-Level Responsibilities</h4><p>2010 IAS promotion batch. Subsequent assignments included District Supply Officer & Settlement Officer, Udaipur; Additional Collector (Judicial), Jaipur-II; and Joint Secretary, Urban Development Department.</p></div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-col-img"><div class="timeline-media"><img class="site-photo" data-feature-media="9" alt="Career journey photograph" loading="lazy" decoding="async" /></div></div>
+                        <div class="timeline-dot" aria-hidden="true"><i class="ph-duotone ph-bank"></i></div>
+                        <div class="timeline-col-content"><span class="timeline-label-year">2022</span><h4>District Collector & District Magistrate, Karauli</h4><p>Served in district leadership as Collector & District Magistrate, Karauli.</p></div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-col-img"><div class="timeline-media"><img class="site-photo" data-feature-media="10" alt="Career journey photograph" loading="lazy" decoding="async" /></div></div>
+                        <div class="timeline-dot" aria-hidden="true"><i class="ph-duotone ph-clipboard-text"></i></div>
+                        <div class="timeline-col-content"><span class="timeline-label-year">2022–2024</span><h4>Departmental Enquiries & Jaipur Heritage Municipal Corporation</h4><p>Served as Commissioner, Departmental Enquiries, Jaipur, and later as Commissioner, Jaipur Heritage Municipal Corporation.</p></div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-col-img"><div class="timeline-media"><img class="site-photo" src="assets/web/1786704355564.jpg" alt="Career journey photograph" loading="lazy" decoding="async" /></div></div>
+                        <div class="timeline-dot" aria-hidden="true"><i class="ph-duotone ph-airplane-tilt"></i></div>
+                        <div class="timeline-col-content"><span class="timeline-label-year">Recent State-Level Roles</span><h4>Civil Aviation, GAD & Kota Leadership</h4><p>Assignments include Director, Civil Aviation; Joint Secretary, GAD; Divisional Commissioner, Kota; Commissioner, CAD, Kota; and Chairman, Kota Development Authority.</p></div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-col-img"><div class="timeline-media"><img class="site-photo" data-feature-media="12" alt="Career journey photograph" loading="lazy" decoding="async" /></div></div>
+                        <div class="timeline-dot" aria-hidden="true"><i class="ph-duotone ph-map-pin-area"></i></div>
+                        <div class="timeline-col-content"><span class="timeline-label-year">2024 onward</span><h4>Collector & District Magistrate, Shahpura</h4><p>A district leadership assignment in Shahpura, continuing a career spanning field administration and state-level governance.</p></div>
+                    </article>
+                </div>
+
+                <div class="timeline-quote reveal">
+                    <div class="quote-card">
+                        <span class="quote-card-mark">“</span>
+                        <p class="serif" style="font-size:clamp(21px,3vw,30px);line-height:1.55;position:relative;z-index:2;">A career built across field administration, district leadership, municipal governance and state-level responsibility.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="achievements">
+            <div class="container">
+                <div class="timeline-header" style="margin-bottom:48px;">
+                    <span class="section-label">Major Assignments</span>
+                    <h2 class="section-title serif">Representative Leadership Responsibilities</h2>
+                    <p class="timeline-header-sub">Selected responsibilities spanning district administration, municipal governance, regional leadership and state-level departments.</p>
+                </div>
+                <div class="achievements-grid">
+                    <article class="achievement-card">
+                        <div><div class="achievement-icon"><i class="ph-duotone ph-bank" aria-hidden="true"></i></div><h4>District Leadership</h4><p>Collector & District Magistrate responsibilities in Karauli and Shahpura.</p></div>
+                        <div class="achievement-footer"><div class="achievement-footer-label">Representative Roles</div><div class="achievement-footer-desc">Karauli · Shahpura</div></div>
+                    </article>
+                    <article class="achievement-card">
+                        <div><div class="achievement-icon"><i class="ph-duotone ph-buildings" aria-hidden="true"></i></div><h4>Urban & Municipal Governance</h4><p>Commissioner, Jaipur Heritage Municipal Corporation, together with experience in the Urban Development Department.</p></div>
+                        <div class="achievement-footer"><div class="achievement-footer-label">Representative Roles</div><div class="achievement-footer-desc">Jaipur Heritage · Urban Development</div></div>
+                    </article>
+                    <article class="achievement-card">
+                        <div><div class="achievement-icon"><i class="ph-duotone ph-map-trifold" aria-hidden="true"></i></div><h4>Kota Regional Leadership</h4><p>Responsibilities include Divisional Commissioner, Kota; Commissioner, CAD; and Chairman, Kota Development Authority.</p></div>
+                        <div class="achievement-footer"><div class="achievement-footer-label">Regional Leadership</div><div class="achievement-footer-desc">Kota Division · CAD · KDA</div></div>
+                    </article>
+                    <article class="achievement-card">
+                        <div><div class="achievement-icon"><i class="ph-duotone ph-briefcase" aria-hidden="true"></i></div><h4>State Secretariat & Departments</h4><p>Responsibilities include Departmental Enquiries, Civil Aviation and the General Administration Department.</p></div>
+                        <div class="achievement-footer"><div class="achievement-footer-label">State-Level Roles</div><div class="achievement-footer-desc">Jaipur · Civil Aviation · GAD</div></div>
+                    </article>
+                    <article class="achievement-card">
+                        <div><div class="achievement-icon"><i class="ph-duotone ph-users-three" aria-hidden="true"></i></div><h4>Rural & Panchayati Raj</h4><p>Field experience includes Vikas Adhikari, Bhinmal and Chief Executive Officer, Zila Parishad, Udaipur.</p></div>
+                        <div class="achievement-footer"><div class="achievement-footer-label">Field Administration</div><div class="achievement-footer-desc">Bhinmal · Zila Parishad Udaipur</div></div>
+                    </article>
+                    <article class="achievement-card">
+                        <div><div class="achievement-icon"><i class="ph-duotone ph-files" aria-hidden="true"></i></div><h4>Revenue & General Administration</h4><p>Multiple SDM, Additional Collector/ADM, Settlement and district-level administrative assignments across Rajasthan.</p></div>
+                        <div class="achievement-footer"><div class="achievement-footer-label">Administrative Breadth</div><div class="achievement-footer-desc">Revenue · Protocol · General Administration</div></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="philosophy">
+            <div class="container philosophy-wrap">
+                <div class="philosophy-left">
+                    <span class="section-label">Professional Profile</span>
+                    <p class="philosophy-quote serif">A service record combining grassroots administration, district governance, municipal leadership and state-level institutional responsibilities.</p>
+                </div>
+                <div class="philosophy-right">
+                    <div class="philosophy-img"><img class="site-photo" src="assets/web/1786704656929.jpg" alt="Rajendra Singh Shekhawat" loading="lazy" decoding="async" /></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education-section" aria-labelledby="education-title">
+            <div class="container">
+                <div class="education-head">
+                    <div>
+                        <span class="section-label">Education & Learning</span>
+                        <h2 id="education-title" class="section-title serif" style="margin-top:12px;">Academic Foundation for Public Leadership</h2>
+                    </div>
+                    <p class="education-head-copy">
+                        A multidisciplinary academic journey spanning the humanities, political science, law, management and public policy, reflecting a broad foundation for a career in administration and public leadership.
+                    </p>
+                </div>
+
+                <div class="education-grid">
+                    <!-- B.A. -->
+                    <article class="education-card">
+                        <div class="education-icon" aria-hidden="true">
+                            <i class="ph-duotone ph-books"></i>
+                        </div>
+                        <div>
+                            <span class="education-type">Arts & Social Sciences</span>
+                            <h3 class="serif">Bachelor of Arts (B.A.)</h3>
+                            <p>
+                                Studied English Literature, Political Science and Economics,
+                                forming a broad academic foundation across the humanities and social sciences.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- M.A. -->
+                    <article class="education-card">
+                        <div class="education-icon" aria-hidden="true">
+                            <i class="ph-duotone ph-bank"></i>
+                        </div>
+                        <div>
+                            <span class="education-type">Political Science</span>
+                            <h3 class="serif">Master of Arts (M.A.)</h3>
+                            <p>
+                                Advanced study in Political Science, with a deeper academic
+                                understanding of political institutions, governance and public affairs.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- LL.B. -->
+                    <article class="education-card">
+                        <div class="education-icon" aria-hidden="true">
+                            <i class="ph-duotone ph-scales"></i>
+                        </div>
+                        <div>
+                            <span class="education-type">Law</span>
+                            <h3 class="serif">Bachelor of Laws (LL.B.)</h3>
+                            <p>
+                                Mohanlal Sukhadia University, Udaipur — adding formal legal
+                                education to an academic background closely connected with public administration.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- MBA -->
+                    <article class="education-card">
+                        <div class="education-icon" aria-hidden="true">
+                            <i class="ph-duotone ph-chart-line-up"></i>
+                        </div>
+                        <div>
+                            <span class="education-type">Management</span>
+                            <h3 class="serif">Master of Business Administration (M.B.A.)</h3>
+                            <p>
+                                Sikkim Manipal University — complementing administrative
+                                experience with studies in management, organization and strategic leadership.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Public Policy -->
+                    <article class="education-card">
+                        <div class="education-icon" aria-hidden="true">
+                            <i class="ph-duotone ph-globe-hemisphere-east"></i>
+                        </div>
+                        <div>
+                            <span class="education-type">Public Policy · Singapore</span>
+                            <h3 class="serif">Certificate Course in Public Policy</h3>
+                            <p>
+                                Lee Kuan Yew School of Public Policy, National University of Singapore —
+                                extending his academic exposure to public policy in an international setting.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="education-feature">
+                    <i class="ph-duotone ph-certificate" aria-hidden="true"></i>
+                    <div>
+                        <strong>Continuous Learning Beyond Formal Degrees</strong>
+                        <span>Professional learning has also included conferences, seminars and study programmes focused on governance, public administration, urban development and public policy.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="events" class="events">
+            <div class="container">
+                <div class="events-header">
+                    <span class="section-label">International Exposure</span>
+                    <h2 class="section-title serif">Professional & Institutional Engagements</h2>
+                    <p class="events-header-sub">Selected international, academic and institutional engagements reflecting continued professional exposure beyond day-to-day administration.</p>
+                </div>
+                <div class="events-grid">
+                    <article class="event-card">
+                        <div class="event-img-box"><img class="site-photo" src="assets/web/1786704656922.jpg" alt="Professional engagement photograph" loading="lazy" decoding="async" /><div class="event-date-chip">Professional Exposure</div></div>
+                        <div class="event-body"><div class="event-meta"><span class="category">Governance</span><span>•</span><span>International</span></div><h4>National & International Conferences, Seminars and Study Programmes</h4><div class="event-footer"><span class="event-venue">Public Administration · Governance · Urban Development</span><span class="event-footer-line"></span></div></div>
+                    </article>
+                    <article class="event-card">
+                        <div class="event-img-box"><img class="site-photo" src="assets/web/1786704656752.jpg" alt="Professional engagement photograph" loading="lazy" decoding="async" /><div class="event-date-chip">Australia</div></div>
+                        <div class="event-body"><div class="event-meta"><span class="category">Academic</span><span>•</span><span>Institutional</span></div><h4>Federation University Australia Programme</h4><div class="event-footer"><span class="event-venue">Academic & Institutional Exposure</span><span class="event-footer-line"></span></div></div>
+                    </article>
+                    <article class="event-card">
+                        <div class="event-img-box"><img class="site-photo" src="assets/web/1786704656697.jpg" alt="Professional engagement photograph" loading="lazy" decoding="async" /><div class="event-date-chip">April 2026</div></div>
+                        <div class="event-body"><div class="event-meta"><span class="category">Victoria</span><span>•</span><span>Australia</span></div><h4>Visit to the Parliament of Victoria</h4><div class="event-footer"><span class="event-venue">Official / Academic Programme</span><span class="event-footer-line"></span></div></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="leadership-roles" class="awards leadership-roles">
+            <div class="container">
+                <div class="awards-header">
+                    <span class="section-label">Leadership Beyond Administration</span>
+                    <h2 class="section-title serif">
+                        Advisory, Educational & Social Roles
+                    </h2>
+                </div>
+                <div class="engagement-grid">
+                    <div class="engagement-item">
+                        <div class="engagement-icon">
+                            <i class="ph-duotone ph-crown"></i>
+                        </div>
+                        <span>Chairman</span>
+                        <strong>Shaurya Dhara Foundation</strong>
+                    </div>
+                    <div class="engagement-item">
+                        <div class="engagement-icon">
+                            <i class="ph-duotone ph-graduation-cap"></i>
+                        </div>
+                        <span>Patron</span>
+                        <strong>Shri Bhawani Niketan Shiksha Samiti, Jaipur</strong>
+                    </div>
+                    <div class="engagement-item">
+                        <div class="engagement-icon">
+                            <i class="ph-duotone ph-hand-heart"></i>
+                        </div>
+                        <span>Patron</span>
+                        <strong>Shri Kalyan Seva Sansthan, Phulia Kalan, Bhilwara</strong>
+                    </div>
+                    <div class="engagement-item">
+                        <div class="engagement-icon">
+                            <i class="ph-duotone ph-globe-hemisphere-east"></i>
+                        </div>
+                        <span>Advisor</span>
+                        <strong>United Global Peace Foundation (UGPF)</strong>
+                    </div>
+                    <div class="engagement-item">
+                        <div class="engagement-icon">
+                            <i class="ph-duotone ph-shield-star"></i>
+                        </div>
+                        <span>Patron</span>
+                        <strong>Shri Pratap Singh Barhath Foundation</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="media" class="media-archive" aria-labelledby="media-title">
+            <div class="container">
+                <div class="media-archive-head reveal">
+                    <span class="section-label">Life in Frames</span>
+                    <h2 id="media-title" class="section-title serif">Moments Across a Life in Public Service</h2>
+                    <p class="media-archive-copy">A visual archive of public engagements, administrative responsibilities, institutional interactions and memorable moments across the years.</p>
+                </div>
+
+                <div id="photo-grid" class="photo-grid" aria-live="polite"></div>
+                <div class="media-load-wrap" id="photo-load-wrap">
+                    <button type="button" class="media-load-btn" id="load-more-photos">
+                        Explore More Photos <i class="ph ph-arrow-down" aria-hidden="true"></i>
+                    </button>
+                    <span class="media-progress-text" id="photo-progress"></span>
+                </div>
+
+                <div class="video-stage reveal">
+                    <div class="video-stage-head">
+                        <div>
+                            <span class="section-label">Motion Archive</span>
+                            <h3 class="serif">Videos & Recorded Moments</h3>
+                        </div>
+                        <p class="video-stage-copy">Selected recordings from events, visits, public interactions and institutional engagements.</p>
+                    </div>
+                    <div id="video-grid" class="video-grid" aria-live="polite"></div>
+                    <div class="media-load-wrap" id="video-load-wrap">
+                        <button type="button" class="media-load-btn" id="load-more-videos">
+                            Explore More Videos <i class="ph ph-arrow-down" aria-hidden="true"></i>
+                        </button>
+                        <span class="media-progress-text" id="video-progress"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="media-lightbox" id="media-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Media viewer">
+            <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close media viewer"><i class="ph ph-x" aria-hidden="true"></i></button>
+            <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous media"><i class="ph ph-caret-left" aria-hidden="true"></i></button>
+            <div class="lightbox-stage" id="lightbox-stage"></div>
+            <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next media"><i class="ph ph-caret-right" aria-hidden="true"></i></button>
+            <div class="lightbox-info" id="lightbox-info"><strong>Photo</strong><span>1 / 1</span></div>
+        </div>
+
+        <section id="address" class="address-section">
+            <div class="address-wrap">
+                <div class="address-card">
+                    <div class="address-icon" aria-hidden="true"><i class="ph-duotone ph-map-pin"></i></div>
+                    <span class="section-label">Roots in Rajasthan</span>
+                    <div class="address-text serif">Sonthali, Jhunjhunu</div>
+                    <div class="address-subtitle">
+                        Sonthali village in Jhunjhunu, Rajasthan, represents the place closely connected with his roots and early life.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-identity">
+                <a href="#hero" class="footer-logo footer-logo--image" aria-label="Rajendra Singh Shekhawat home">
+                    <img
+                        class="brand-logo-img footer-brand-logo"
+                        src="assets/logo.png"
+                        alt="Rajendra Singh Shekhawat"
+                    />
+                </a>
+                <p style="max-width: 320px">
+                    Administrative experience across district governance,
+                    urban development, rural administration, and state-level
+                    responsibilities in Rajasthan.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h5>Quick Links</h5>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#journey">Career Journey</a></li>
+                    <li><a href="#achievements">Major Assignments</a></li>
+                </ul>
+            </div>
+
+           <div class="footer-col">
+            <h5>Explore</h5>
+            <ul class="footer-links">
+                <li><a href="#honours-recognition">Honours & Recognition</a></li>
+                <li><a href="#education">Education & Learning</a></li>
+                <li><a href="#events">Global Exposure</a></li>
+                <li><a href="#media">Media Archive</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h5>Career & Profile</h5>
+            <ul class="footer-links">
+                <li><a href="#about">Profile</a></li>
+                <li><a href="#journey">Career Journey</a></li>
+                <li><a href="#achievements">Major Assignments</a></li>
+                <li><a href="#leadership-roles">Social & Advisory Roles</a></li>
+            </ul>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>&copy; 2026 Rajendra Singh Shekhawat. All Rights Reserved.</span>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="ph ph-arrow-up" aria-hidden="true"></i>
+    </button>
+
+
+    <script id="media-manifest" type="application/json">
+        {
+          "images": [
+              "assets/images/1786704355320.jpg",
+              "assets/images/1786704355323.jpg",
+              "assets/images/1786704355328.jpg",
+              "assets/images/1786704355331.jpg",
+              "assets/images/1786704355335.jpg",
+              "assets/images/1786704355338.jpg",
+              "assets/images/1786704355343.jpg",
+              "assets/images/1786704355347.jpg",
+              "assets/images/1786704355350.jpg",
+              "assets/images/1786704355357.jpg",
+              "assets/images/1786704355362.jpg",
+              "assets/images/1786704355365.jpg",
+              "assets/images/1786704355368.jpg",
+              "assets/images/1786704355371.jpg",
+              "assets/images/1786704355375.jpg",
+              "assets/images/1786704355380.jpg",
+              "assets/images/1786704355383.jpg",
+              "assets/images/1786704355386.jpg",
+              "assets/images/1786704355389.jpg",
+              "assets/images/1786704355394.jpg",
+              "assets/images/1786704355397.jpg",
+              "assets/images/1786704355400.jpg",
+              "assets/images/1786704355404.jpg",
+              "assets/images/1786704355407.jpg",
+              "assets/images/1786704355411.jpg",
+              "assets/images/1786704355415.jpg",
+              "assets/images/1786704355418.jpg",
+              "assets/images/1786704355421.jpg",
+              "assets/images/1786704355425.jpg",
+              "assets/images/1786704355430.jpg",
+              "assets/images/1786704355433.jpg",
+              "assets/images/1786704355436.jpg",
+              "assets/images/1786704355444.jpg",
+              "assets/images/1786704355448.jpg",
+              "assets/images/1786704355451.jpg",
+              "assets/images/1786704355454.jpg",
+              "assets/images/1786704355457.jpg",
+              "assets/images/1786704355462.jpg",
+              "assets/images/1786704355466.jpg",
+              "assets/images/1786704355469.jpg",
+              "assets/images/1786704355472.jpg",
+              "assets/images/1786704355475.jpg",
+              "assets/images/1786704355479.jpg",
+              "assets/images/1786704355482.jpg",
+              "assets/images/1786704355486.jpg",
+              "assets/images/1786704355489.jpg",
+              "assets/images/1786704355493.jpg",
+              "assets/images/1786704355497.jpg",
+              "assets/images/1786704355500.jpg",
+              "assets/images/1786704355503.jpg",
+              "assets/images/1786704355506.jpg",
+              "assets/images/1786704355510.jpg",
+              "assets/images/1786704355513.jpg",
+              "assets/images/1786704355520.jpg",
+              "assets/images/1786704355523.jpg",
+              "assets/images/1786704355527.jpg",
+              "assets/images/1786704355531.jpg",
+              "assets/images/1786704355534.jpg",
+              "assets/images/1786704355537.jpg",
+              "assets/images/1786704355540.jpg",
+              "assets/images/1786704355544.jpg",
+              "assets/images/1786704355547.jpg",
+              "assets/images/1786704355550.jpg",
+              "assets/images/1786704355553.jpg",
+              "assets/images/1786704355557.jpg",
+              "assets/images/1786704355560.jpg",
+              "assets/images/1786704355564.jpg",
+              "assets/images/1786704355567.jpg",
+              "assets/images/1786704355570.jpg",
+              "assets/images/1786704355573.jpg",
+              "assets/images/1786704355577.jpg",
+              "assets/images/1786704355580.jpg",
+              "assets/images/1786704355584.jpg",
+              "assets/images/1786704355587.jpg",
+              "assets/images/1786704355590.jpg",
+              "assets/images/1786704355593.jpg",
+              "assets/images/1786704355597.jpg",
+              "assets/images/1786704355600.jpg",
+              "assets/images/1786704355603.jpg",
+              "assets/images/1786704355606.jpg",
+              "assets/images/1786704355610.jpg",
+              "assets/images/1786704355613.jpg",
+              "assets/images/1786704355617.jpg",
+              "assets/images/1786704355620.jpg",
+              "assets/images/1786704355622.jpg",
+              "assets/images/1786704355627.jpg",
+              "assets/images/1786704355630.jpg",
+              "assets/images/1786704355633.jpg",
+              "assets/images/1786704355637.jpg",
+              "assets/images/1786704355640.jpg",
+              "assets/images/1786704355643.jpg",
+              "assets/images/1786704355647.jpg",
+              "assets/images/1786704355650.jpg",
+              "assets/images/1786704355653.jpg",
+              "assets/images/1786704355657.jpg",
+              "assets/images/1786704505634.jpg",
+              "assets/images/1786704505639.jpg",
+              "assets/images/1786704505642.jpg",
+              "assets/images/1786704505646.jpg",
+              "assets/images/1786704505651.jpg",
+              "assets/images/1786704505655.jpg",
+              "assets/images/1786704505659.jpg",
+              "assets/images/1786704505662.jpg",
+              "assets/images/1786704505666.jpg",
+              "assets/images/1786704505671.jpg",
+              "assets/images/1786704505675.jpg",
+              "assets/images/1786704505678.jpg",
+              "assets/images/1786704505681.jpg",
+              "assets/images/1786704505685.jpg",
+              "assets/images/1786704505689.jpg",
+              "assets/images/1786704505704.jpg",
+              "assets/images/1786704505707.jpg",
+              "assets/images/1786704505710.jpg",
+              "assets/images/1786704505713.jpg",
+              "assets/images/1786704505717.jpg",
+              "assets/images/1786704505722.jpg",
+              "assets/images/1786704505725.jpg",
+              "assets/images/1786704505728.jpg",
+              "assets/images/1786704505731.jpg",
+              "assets/images/1786704505735.jpg",
+              "assets/images/1786704505739.jpg",
+              "assets/images/1786704505742.jpg",
+              "assets/images/1786704505746.jpg",
+              "assets/images/1786704505749.jpg",
+              "assets/images/1786704505753.jpg",
+              "assets/images/1786704505757.jpg",
+              "assets/images/1786704505778.jpg",
+              "assets/images/1786704505781.jpg",
+              "assets/images/1786704505785.jpg",
+              "assets/images/1786704505789.jpg",
+              "assets/images/1786704505792.jpg",
+              "assets/images/1786704505796.jpg",
+              "assets/images/1786704505803.jpg",
+              "assets/images/1786704505807.jpg",
+              "assets/images/1786704505811.jpg",
+              "assets/images/1786704505814.jpg",
+              "assets/images/1786704505825.jpg",
+              "assets/images/1786704505832.jpg",
+              "assets/images/1786704505852.jpg",
+              "assets/images/1786704505867.jpg",
+              "assets/images/1786704505879.jpg",
+              "assets/images/1786704505891.jpg",
+              "assets/images/1786704505894.jpg",
+              "assets/images/1786704505901.jpg",
+              "assets/images/1786704505905.jpg",
+              "assets/images/1786704505908.jpg",
+              "assets/images/1786704505915.jpg",
+              "assets/images/1786704505922.jpg",
+              "assets/images/1786704505926.jpg",
+              "assets/images/1786704505929.jpg",
+              "assets/images/1786704505932.jpg",
+              "assets/images/1786704505936.jpg",
+              "assets/images/1786704505940.jpg",
+              "assets/images/1786704505943.jpg",
+              "assets/images/1786704505953.jpg",
+              "assets/images/1786704505956.jpg",
+              "assets/images/1786704505959.jpg",
+              "assets/images/1786704505962.jpg",
+              "assets/images/1786704505966.jpg",
+              "assets/images/1786704505970.jpg",
+              "assets/images/1786704505974.jpg",
+              "assets/images/1786704505980.jpg",
+              "assets/images/1786704505985.jpg",
+              "assets/images/1786704505989.jpg",
+              "assets/images/1786704505996.jpg",
+              "assets/images/1786704656639.jpg",
+              "assets/images/1786704656643.jpg",
+              "assets/images/1786704656648.jpg",
+              "assets/images/1786704656651.jpg",
+              "assets/images/1786704656655.jpg",
+              "assets/images/1786704656670.jpg",
+              "assets/images/1786704656673.jpg",
+              "assets/images/1786704656676.jpg",
+              "assets/images/1786704656684.jpg",
+              "assets/images/1786704656687.jpg",
+              "assets/images/1786704656690.jpg",
+              "assets/images/1786704656693.jpg",
+              "assets/images/1786704656697.jpg",
+              "assets/images/1786704656700.jpg",
+              "assets/images/1786704656703.jpg",
+              "assets/images/1786704656706.jpg",
+              "assets/images/1786704656710.jpg",
+              "assets/images/1786704656715.jpg",
+              "assets/images/1786704656718.jpg",
+              "assets/images/1786704656722.jpg",
+              "assets/images/1786704656725.jpg",
+              "assets/images/1786704656729.jpg",
+              "assets/images/1786704656733.jpg",
+              "assets/images/1786704656737.jpg",
+              "assets/images/1786704656740.jpg",
+              "assets/images/1786704656744.jpg",
+              "assets/images/1786704656748.jpg",
+              "assets/images/1786704656752.jpg",
+              "assets/images/1786704656755.jpg",
+              "assets/images/1786704656759.jpg",
+              "assets/images/1786704656762.jpg",
+              "assets/images/1786704656766.jpg",
+              "assets/images/1786704656769.jpg",
+              "assets/images/1786704656772.jpg",
+              "assets/images/1786704656775.jpg",
+              "assets/images/1786704656779.jpg",
+              "assets/images/1786704656782.jpg",
+              "assets/images/1786704656785.jpg",
+              "assets/images/1786704656788.jpg",
+              "assets/images/1786704656792.jpg",
+              "assets/images/1786704656795.jpg",
+              "assets/images/1786704656799.jpg",
+              "assets/images/1786704656802.jpg",
+              "assets/images/1786704656805.jpg",
+              "assets/images/1786704656809.jpg",
+              "assets/images/1786704656812.jpg",
+              "assets/images/1786704656816.jpg",
+              "assets/images/1786704656819.jpg",
+              "assets/images/1786704656822.jpg",
+              "assets/images/1786704656826.jpg",
+              "assets/images/1786704656830.jpg",
+              "assets/images/1786704656833.jpg",
+              "assets/images/1786704656836.jpg",
+              "assets/images/1786704656839.jpg",
+              "assets/images/1786704656842.jpg",
+              "assets/images/1786704656846.jpg",
+              "assets/images/1786704656849.jpg",
+              "assets/images/1786704656852.jpg",
+              "assets/images/1786704656856.jpg",
+              "assets/images/1786704656859.jpg",
+              "assets/images/1786704656862.jpg",
+              "assets/images/1786704656866.jpg",
+              "assets/images/1786704656869.jpg",
+              "assets/images/1786704656872.jpg",
+              "assets/images/1786704656876.jpg",
+              "assets/images/1786704656879.jpg",
+              "assets/images/1786704656883.jpg",
+              "assets/images/1786704656886.jpg",
+              "assets/images/1786704656889.jpg",
+              "assets/images/1786704656892.jpg",
+              "assets/images/1786704656896.jpg",
+              "assets/images/1786704656899.jpg",
+              "assets/images/1786704656902.jpg",
+              "assets/images/1786704656906.jpg",
+              "assets/images/1786704656909.jpg",
+              "assets/images/1786704656912.jpg",
+              "assets/images/1786704656916.jpg",
+              "assets/images/1786704656919.jpg",
+              "assets/images/1786704656922.jpg",
+              "assets/images/1786704656925.jpg",
+              "assets/images/1786704656929.jpg",
+              "assets/images/1786704656932.jpg",
+              "assets/images/1786704656936.jpg",
+              "assets/images/1786704656939.jpg",
+              "assets/images/1786704656942.jpg",
+              "assets/images/1786704656945.jpg",
+              "assets/images/1786704656949.jpg",
+              "assets/images/1786704656952.jpg",
+              "assets/images/1786704656955.jpg"
+          ],
+          "videos": [
+              "assets/videos/1786704355316.mp4",
+              "assets/videos/1786704355439.mp4",
+              "assets/videos/1786704355516.mp4",
+              "assets/videos/1786704505692.mp4",
+              "assets/videos/1786704505696.mp4",
+              "assets/videos/1786704505699.mp4",
+              "assets/videos/1786704505760.mp4",
+              "assets/videos/1786704505763.mp4",
+              "assets/videos/1786704505767.mp4",
+              "assets/videos/1786704505771.mp4",
+              "assets/videos/1786704505775.mp4",
+              "assets/videos/1786704505799.mp4",
+              "assets/videos/1786704505819.mp4",
+              "assets/videos/1786704505828.mp4",
+              "assets/videos/1786704505836.mp4",
+              "assets/videos/1786704505841.mp4",
+              "assets/videos/1786704505844.mp4",
+              "assets/videos/1786704505847.mp4",
+              "assets/videos/1786704505856.mp4",
+              "assets/videos/1786704505860.mp4",
+              "assets/videos/1786704505863.mp4",
+              "assets/videos/1786704505871.mp4",
+              "assets/videos/1786704505876.mp4",
+              "assets/videos/1786704505882.mp4",
+              "assets/videos/1786704505887.mp4",
+              "assets/videos/1786704505897.mp4",
+              "assets/videos/1786704505911.mp4",
+              "assets/videos/1786704505918.mp4",
+              "assets/videos/1786704505946.mp4",
+              "assets/videos/1786704505949.mp4",
+              "assets/videos/1786704505977.mp4",
+              "assets/videos/1786704505992.mp4",
+              "assets/videos/1786704656635.mp4",
+              "assets/videos/1786704656659.mp4",
+              "assets/videos/1786704656664.mp4",
+              "assets/videos/1786704656667.mp4",
+              "assets/videos/1786704656680.mp4"
+          ]
+        }
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            /* sidebar menu */
+            const menuToggle = document.getElementById("menu-toggle");
+            const sidebarClose = document.getElementById("sidebar-close");
+            const sidebar = document.getElementById("sidebar");
+            const overlay = document.getElementById("sidebar-overlay");
+            const sidebarLinks = document.querySelectorAll(".sidebar-link");
+
+            function openSidebar() {
+                if (!sidebar || !overlay) return;
+                sidebar.classList.add("active");
+                overlay.classList.add("active");
+                document.body.classList.add("no-scroll");
+                menuToggle?.setAttribute("aria-expanded", "true");
+            }
+
+            function closeSidebar() {
+                if (!sidebar || !overlay) return;
+                sidebar.classList.remove("active");
+                overlay.classList.remove("active");
+                document.body.classList.remove("no-scroll");
+                menuToggle?.setAttribute("aria-expanded", "false");
+            }
+
+            menuToggle?.addEventListener("click", openSidebar);
+            sidebarClose?.addEventListener("click", closeSidebar);
+            overlay?.addEventListener("click", closeSidebar);
+            sidebarLinks.forEach((link) =>
+                link.addEventListener("click", closeSidebar),
+            );
+
+            /* navbar items highlight - original bottom-of-page fix */
+            const header = document.querySelector("header");
+            const navLinks = document.querySelectorAll(".nav-link");
+            const sections = document.querySelectorAll("section[id]");
+
+            function updateActiveNav() {
+                const headerH = header ? header.offsetHeight : 80;
+                let currentSection = "";
+
+                const isBottom =
+                    window.innerHeight + window.scrollY >=
+                    document.documentElement.scrollHeight - 200;
+
+                if (isBottom) {
+                    currentSection = "";
+                } else {
+                    sections.forEach((section) => {
+                        const sectionTop = section.offsetTop;
+                        if (window.scrollY >= sectionTop - headerH - 32) {
+                            currentSection = section.getAttribute("id") || "";
+                        }
+                    });
+                }
+
+                navLinks.forEach((link) => {
+                    link.classList.toggle(
+                        "active",
+                        link.getAttribute("data-section") === currentSection,
+                    );
+                });
+            }
+
+            /* back to top - same threshold behavior as original */
+            const backToTopBtn = document.getElementById("backToTop");
+            const aboutSection = document.getElementById("about");
+
+            function handleBackToTopVisibility() {
+                if (!backToTopBtn || !aboutSection) return;
+
+                const aboutThreshold = aboutSection.offsetTop;
+                if (window.scrollY >= aboutThreshold) {
+                    backToTopBtn.classList.add("show");
+                } else {
+                    backToTopBtn.classList.remove("show");
+                }
+            }
+
+            if (backToTopBtn) {
+                backToTopBtn.addEventListener("click", () => {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth",
+                    });
+                });
+            }
+
+            /* timeline progress fill - copied from original behavior */
+            const timeline = document.getElementById("timeline-wrapper");
+            const timelineLine = document.querySelector(".timeline-line");
+            const timelineProgress = document.getElementById("timeline-progress");
+            const timelineItems = [
+                ...document.querySelectorAll(".timeline-item"),
+            ];
+
+            function updateTimelineProgress() {
+                if (
+                    !timeline ||
+                    !timelineLine ||
+                    !timelineProgress ||
+                    timelineItems.length === 0
+                )
+                    return;
+
+                const firstDot = timelineItems[0].querySelector(".timeline-dot");
+                const lastDot =
+                    timelineItems[timelineItems.length - 1].querySelector(
+                        ".timeline-dot",
+                    );
+
+                if (!firstDot || !lastDot) return;
+
+                const timelineRect = timeline.getBoundingClientRect();
+
+                const start =
+                    firstDot.getBoundingClientRect().top -
+                    timelineRect.top +
+                    firstDot.offsetHeight / 2;
+
+                const end =
+                    lastDot.getBoundingClientRect().top -
+                    timelineRect.top +
+                    lastDot.offsetHeight / 2;
+
+                timelineLine.style.top = `${start}px`;
+                timelineLine.style.height = `${end - start}px`;
+
+                const trigger = window.innerHeight * 0.65;
+
+                let progress = trigger - timelineRect.top - start;
+                progress = Math.max(0, Math.min(progress, end - start));
+
+                timelineProgress.style.top = `${start}px`;
+                timelineProgress.style.height = `${progress}px`;
+
+                timelineItems.forEach((item) => {
+                    const dot = item.querySelector(".timeline-dot");
+                    if (!dot) return;
+
+                    const dotY =
+                        dot.getBoundingClientRect().top +
+                        dot.offsetHeight / 2;
+
+                    if (dotY < trigger) {
+                        item.classList.add("active");
+                    } else {
+                        item.classList.remove("active");
+                    }
+                });
+            }
+
+            let ticking = false;
+            function onScrollOrResize() {
+                if (ticking) return;
+                ticking = true;
+
+                requestAnimationFrame(() => {
+                    updateActiveNav();
+                    handleBackToTopVisibility();
+                    updateTimelineProgress();
+                    ticking = false;
+                });
+            }
+
+            window.addEventListener("scroll", onScrollOrResize, {
+                passive: true,
+            });
+            window.addEventListener("resize", onScrollOrResize);
+            window.addEventListener("load", onScrollOrResize);
+
+            updateActiveNav();
+            handleBackToTopVisibility();
+            updateTimelineProgress();
+
+            /* filesystem-powered media archive */
+            const manifestNode = document.getElementById("media-manifest");
+            let mediaManifest = { images: [], videos: [] };
+
+            try {
+                mediaManifest = JSON.parse(manifestNode?.textContent || "{}");
+            } catch (error) {
+                console.error("Unable to read media manifest:", error);
+            }
+
+            const galleryImages = Array.isArray(mediaManifest.images)
+                ? mediaManifest.images
+                : [];
+            const galleryVideos = Array.isArray(mediaManifest.videos)
+                ? mediaManifest.videos
+                : [];
+
+            const safeMediaPath = (value) => encodeURI(String(value || "")).replace(/#/g, "%23");
+
+            /* Use the first archive photographs throughout existing visual slots.
+               Reorder filenames (001-, 002-, etc.) to control which image appears where. */
+            document.querySelectorAll("[data-feature-media]").forEach((img) => {
+                const mediaIndex = Number(img.getAttribute("data-feature-media") || 0);
+                if (galleryImages.length) {
+                    const source = galleryImages[mediaIndex % galleryImages.length];
+                    img.src = safeMediaPath(source);
+                }
+            });
+
+            const photoGrid = document.getElementById("photo-grid");
+            const videoGrid = document.getElementById("video-grid");
+            const photoLoadWrap = document.getElementById("photo-load-wrap");
+            const videoLoadWrap = document.getElementById("video-load-wrap");
+            const loadMorePhotos = document.getElementById("load-more-photos");
+            const loadMoreVideos = document.getElementById("load-more-videos");
+            const photoProgress = document.getElementById("photo-progress");
+            const videoProgress = document.getElementById("video-progress");
+            const mediaTotalCount = document.getElementById("media-total-count");
+
+            const PHOTO_BATCH = 24;
+            const VIDEO_BATCH = 12;
+            let visiblePhotos = 0;
+            let visibleVideos = 0;
+
+            const createEmptyState = (text) => {
+                const el = document.createElement("div");
+                el.className = "media-empty";
+                el.textContent = text;
+                return el;
+            };
+
+            function renderMorePhotos() {
+                if (!photoGrid) return;
+                const nextLimit = Math.min(visiblePhotos + PHOTO_BATCH, galleryImages.length);
+
+                for (let i = visiblePhotos; i < nextLimit; i += 1) {
+                    const card = document.createElement("button");
+                    card.type = "button";
+                    card.className = "photo-card";
+                    card.setAttribute("aria-label", `Open photograph ${i + 1}`);
+                    card.dataset.mediaType = "image";
+                    card.dataset.mediaIndex = String(i);
+
+                    const img = document.createElement("img");
+                    img.src = safeMediaPath(galleryImages[i]);
+                    img.alt = `Rajendra Singh Shekhawat photo ${i + 1}`;
+                    img.loading = "lazy";
+                    img.decoding = "async";
+
+                    const meta = document.createElement("span");
+                    meta.className = "photo-card-meta";
+                    meta.innerHTML = `<span class="photo-card-index"><strong>Moment ${String(i + 1).padStart(2, "0")}</strong></span><span class="photo-card-open"><i class="ph ph-arrows-out-simple" aria-hidden="true"></i></span>`;
+
+                    card.append(img, meta);
+                    photoGrid.appendChild(card);
+                }
+
+                visiblePhotos = nextLimit;
+                if (photoProgress) photoProgress.textContent = `${visiblePhotos} of ${galleryImages.length} photographs`;
+                if (photoLoadWrap) photoLoadWrap.hidden = visiblePhotos >= galleryImages.length || galleryImages.length === 0;
+            }
+
+            function renderMoreVideos() {
+                if (!videoGrid) return;
+                const nextLimit = Math.min(visibleVideos + VIDEO_BATCH, galleryVideos.length);
+
+                for (let i = visibleVideos; i < nextLimit; i += 1) {
+                    const card = document.createElement("button");
+                    card.type = "button";
+                    card.className = "video-card";
+                    card.setAttribute("aria-label", `Play video ${i + 1}`);
+                    card.dataset.mediaType = "video";
+                    card.dataset.mediaIndex = String(i);
+
+                    const video = document.createElement("video");
+                    video.src = safeMediaPath(galleryVideos[i]);
+                    video.preload = "metadata";
+                    video.muted = true;
+                    video.playsInline = true;
+                    video.tabIndex = -1;
+
+                    const play = document.createElement("span");
+                    play.className = "video-play";
+                    play.innerHTML = '<span><i class="ph ph-play" aria-hidden="true"></i></span>';
+
+                    const label = document.createElement("span");
+                    label.className = "video-card-label";
+                    label.textContent = `Video ${String(i + 1).padStart(2, "0")}`;
+
+                    card.append(video, play, label);
+                    videoGrid.appendChild(card);
+                }
+
+                visibleVideos = nextLimit;
+                if (videoProgress) videoProgress.textContent = `${visibleVideos} of ${galleryVideos.length} videos`;
+                if (videoLoadWrap) videoLoadWrap.hidden = visibleVideos >= galleryVideos.length || galleryVideos.length === 0;
+            }
+
+            if (mediaTotalCount) {
+                const total = galleryImages.length + galleryVideos.length;
+                mediaTotalCount.textContent = total
+                    ? `${galleryImages.length} Photos · ${galleryVideos.length} Videos`
+                    : "Photo & Video Archive";
+            }
+
+            if (photoGrid) {
+                if (galleryImages.length) renderMorePhotos();
+                else photoGrid.appendChild(createEmptyState("The photographic archive will appear here."));
+            }
+
+            if (videoGrid) {
+                if (galleryVideos.length) renderMoreVideos();
+                else videoGrid.appendChild(createEmptyState("The video archive will appear here."));
+            }
+
+            loadMorePhotos?.addEventListener("click", renderMorePhotos);
+            loadMoreVideos?.addEventListener("click", renderMoreVideos);
+
+            /* Lightbox for both photographs and videos */
+            const mediaLightbox = document.getElementById("media-lightbox");
+            const lightboxStage = document.getElementById("lightbox-stage");
+            const lightboxClose = document.getElementById("lightbox-close");
+            const lightboxPrev = document.getElementById("lightbox-prev");
+            const lightboxNext = document.getElementById("lightbox-next");
+            const lightboxInfo = document.getElementById("lightbox-info");
+            let activeMediaType = "image";
+            let activeMediaIndex = 0;
+
+            const activeCollection = () =>
+                activeMediaType === "video" ? galleryVideos : galleryImages;
+
+            function updateLightbox() {
+                if (!lightboxStage || !lightboxInfo) return;
+                const collection = activeCollection();
+                if (!collection.length) return;
+
+                activeMediaIndex = (activeMediaIndex + collection.length) % collection.length;
+                lightboxStage.innerHTML = "";
+
+                if (activeMediaType === "video") {
+                    const video = document.createElement("video");
+                    video.src = safeMediaPath(collection[activeMediaIndex]);
+                    video.controls = true;
+                    video.autoplay = true;
+                    video.playsInline = true;
+                    video.preload = "metadata";
+                    lightboxStage.appendChild(video);
+                } else {
+                    const img = document.createElement("img");
+                    img.src = safeMediaPath(collection[activeMediaIndex]);
+                    img.alt = `Rajendra Singh Shekhawat photograph ${activeMediaIndex + 1}`;
+                    lightboxStage.appendChild(img);
+                }
+
+                lightboxInfo.innerHTML = `<strong>${activeMediaType === "video" ? "Video" : "Photo"}</strong><span>${activeMediaIndex + 1} / ${collection.length}</span>`;
+            }
+
+            function openLightbox(type, index) {
+                if (!mediaLightbox) return;
+                activeMediaType = type;
+                activeMediaIndex = index;
+                updateLightbox();
+                mediaLightbox.classList.add("open");
+                mediaLightbox.setAttribute("aria-hidden", "false");
+                document.body.classList.add("media-open");
+                lightboxClose?.focus();
+            }
+
+            function closeLightbox() {
+                if (!mediaLightbox || !lightboxStage) return;
+                mediaLightbox.classList.remove("open");
+                mediaLightbox.setAttribute("aria-hidden", "true");
+                document.body.classList.remove("media-open");
+                const video = lightboxStage.querySelector("video");
+                if (video) video.pause();
+                lightboxStage.innerHTML = "";
+            }
+
+            photoGrid?.addEventListener("click", (event) => {
+                const card = event.target.closest(".photo-card");
+                if (!card) return;
+                openLightbox("image", Number(card.dataset.mediaIndex || 0));
+            });
+
+            videoGrid?.addEventListener("click", (event) => {
+                const card = event.target.closest(".video-card");
+                if (!card) return;
+                openLightbox("video", Number(card.dataset.mediaIndex || 0));
+            });
+
+            lightboxClose?.addEventListener("click", closeLightbox);
+            lightboxPrev?.addEventListener("click", () => {
+                activeMediaIndex -= 1;
+                updateLightbox();
+            });
+            lightboxNext?.addEventListener("click", () => {
+                activeMediaIndex += 1;
+                updateLightbox();
+            });
+
+            mediaLightbox?.addEventListener("click", (event) => {
+                if (event.target === mediaLightbox) closeLightbox();
+            });
+
+            document.addEventListener("keydown", (event) => {
+                if (!mediaLightbox?.classList.contains("open")) return;
+                if (event.key === "Escape") closeLightbox();
+                if (event.key === "ArrowLeft") {
+                    activeMediaIndex -= 1;
+                    updateLightbox();
+                }
+                if (event.key === "ArrowRight") {
+                    activeMediaIndex += 1;
+                    updateLightbox();
+                }
+            });
+
+
+            /* reveal elements on scroll */
+            const revealEls = document.querySelectorAll(".reveal");
+            if ("IntersectionObserver" in window) {
+                const io = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach((entry) => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add("in-view");
+                                io.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    { threshold: 0.12 },
+                );
+                revealEls.forEach((el) => io.observe(el));
+            } else {
+                revealEls.forEach((el) => el.classList.add("in-view"));
+            }
+        });
+    </script>
+</body>
+
+</html>
